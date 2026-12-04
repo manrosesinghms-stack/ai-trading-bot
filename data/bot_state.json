@@ -1,7 +1,22 @@
 {
   "balance": 268.5466638326019,
   "start_balance": 500.0,
-  "positions": [],
+  "positions": [
+    {
+      "id": 935468,
+      "symbol": "XAUUSD",
+      "direction": "Buy",
+      "entry": 3783.300048828125,
+      "sl": 3747.51901,
+      "tp": 3807.15408,
+      "risk_usd": 13.427333191630096,
+      "atr": 23.854026696235877,
+      "tf": "H1",
+      "opened_at": "2026-12-04 18:48:07 UTC",
+      "pnl": 0.0,
+      "current_price": 3783.300048828125
+    }
+  ],
   "trades": [
     {
       "id": 934767,
@@ -3177,7 +3192,7 @@
       "total_return": 3.31
     }
   ],
-  "scan_count": 9353,
+  "scan_count": 9354,
   "started_at": "2026-06-05 20:21:42 UTC",
-  "last_scan": "2026-12-04 09:47:24 UTC"
+  "last_scan": "2026-12-04 18:48:07 UTC"
 }
