@@ -13,8 +13,8 @@
       "atr": 13.85579939211738,
       "tf": "H1",
       "opened_at": "2026-12-22 10:49:50 UTC",
-      "pnl": -1.2131,
-      "current_price": 3603.89990234375
+      "pnl": 6.1897,
+      "current_price": 3615.800048828125
     }
   ],
   "trades": [
@@ -3268,7 +3268,7 @@
       "total_return": 3.31
     }
   ],
-  "scan_count": 9406,
+  "scan_count": 9407,
   "started_at": "2026-06-05 20:21:42 UTC",
-  "last_scan": "2026-12-22 17:52:26 UTC"
+  "last_scan": "2026-12-22 22:49:32 UTC"
 }
