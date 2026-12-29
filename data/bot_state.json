@@ -1,7 +1,8 @@
 {
-  "balance": 267.1041734064244,
+  "balance": 275.8987448095442,
   "start_balance": 500.0,
-  "positions": [
+  "positions": [],
+  "trades": [
     {
       "id": 943273,
       "symbol": "XAUUSD",
@@ -13,11 +14,14 @@
       "atr": 12.263568598455237,
       "tf": "H1",
       "opened_at": "2026-12-29 01:56:04 UTC",
-      "pnl": -8.3855,
-      "current_price": 3630.300048828125
-    }
-  ],
-  "trades": [
+      "pnl": 8.7946,
+      "current_price": 3630.300048828125,
+      "exit": 3606.63633,
+      "closed_at": "2026-12-29 17:22:30 UTC",
+      "reason": "Take Profit",
+      "balance_after": 275.8987,
+      "total_return": -44.82
+    },
     {
       "id": 940572,
       "symbol": "XAUUSD",
@@ -3287,7 +3291,7 @@
       "total_return": 3.31
     }
   ],
-  "scan_count": 9433,
+  "scan_count": 9434,
   "started_at": "2026-06-05 20:21:42 UTC",
-  "last_scan": "2026-12-29 09:14:12 UTC"
+  "last_scan": "2026-12-29 17:22:30 UTC"
 }
