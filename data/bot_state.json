@@ -1,7 +1,22 @@
 {
   "balance": 275.8987448095442,
   "start_balance": 500.0,
-  "positions": [],
+  "positions": [
+    {
+      "id": 943774,
+      "symbol": "XAUUSD",
+      "direction": "Sell",
+      "entry": 3554.800048828125,
+      "sl": 3572.37417,
+      "tp": 3543.08397,
+      "risk_usd": 13.79493724047721,
+      "atr": 11.71608080938145,
+      "tf": "H1",
+      "opened_at": "2026-12-30 11:07:08 UTC",
+      "pnl": 0.0,
+      "current_price": 3554.800048828125
+    }
+  ],
   "trades": [
     {
       "id": 943273,
@@ -3291,7 +3306,7 @@
       "total_return": 3.31
     }
   ],
-  "scan_count": 9436,
+  "scan_count": 9437,
   "started_at": "2026-06-05 20:21:42 UTC",
-  "last_scan": "2026-12-30 03:17:31 UTC"
+  "last_scan": "2026-12-30 11:07:08 UTC"
 }
